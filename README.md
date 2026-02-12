@@ -1,4 +1,4 @@
-# Diabetes Classification — SVM Model
+# Diabetes Classification-SVM Model
 
 ## Description
 
@@ -6,8 +6,8 @@ A compact project that trains a linear Support Vector Machine (SVM) on a diabete
 
 ## Files
 
-- `diabetes.csv` — dataset (place in project root)
-- `Diabetes.ipynb` — Jupyter notebook with the full workflow
+- `diabetes.csv`-dataset (place in project root)
+- `Diabetes.ipynb`-Jupyter notebook with the full workflow
 
 ## Requirements
 
@@ -47,3 +47,4 @@ Set a `random_state` in `train_test_split` if you want reproducible train/test s
 ## Contributing
 
 - Try other classifiers, add cross-validation, and report additional metrics (precision, recall, F1, confusion matrix).
+
